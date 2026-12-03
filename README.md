@@ -21,7 +21,7 @@
 
 ### Top Languages
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=neowguk&theme=buefy&exclude_repo=Computer-Science-Engineering&layout=compact&langs_count=10" alt="NeowGuk's most-used languages" />
+<img src="./profile-summary-card-output/buefy/2-most-commit-language.svg" alt="NeowGuk's most-used languages" />
 
 ### Tools I've Used 🛠️
 

@@ -3,7 +3,7 @@
 ### 🐶 NeowGuk GitHub 🐶
 
 <a href="https://github.com/neowguk">
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fneowguk&amp;count_bg=%23000000&amp;title_bg=%23000000&amp;icon=github.svg&amp;icon_color=%23E7E7E7&amp;title=GitHub&amp;edge_flat=false" alt="GitHub 방문자 수" />
+  <img src="https://komarev.com/ghpvc/?username=neowguk&label=GitHub&color=000000&style=flat" alt="GitHub 방문자 수" />
 </a>
 <a href="https://solved.ac/tkagh6a7ab">
   <img src="https://mazassumnida.wtf/api/mini/generate_badge?boj=tkagh6a7ab" alt="solved.ac 티어" />
@@ -13,7 +13,7 @@
 
 📊 I mainly focus on data analysis.
 
-<img src="https://github-readme-stats.vercel.app/api?username=neowguk&amp;show_icons=true&amp;theme=buefy" alt="NeowGuk's GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=neowguk&theme=default" alt="NeowGuk's GitHub streak" />
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ### Top Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neowguk&amp;theme=buefy&amp;exclude_repo=Computer-Science-Engineering&amp;layout=compact&amp;langs_count=10" alt="NeowGuk's most-used languages" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=neowguk&theme=buefy&exclude_repo=Computer-Science-Engineering&layout=compact&langs_count=10" alt="NeowGuk's most-used languages" />
 
 ### Tools I've Used 🛠️
 
